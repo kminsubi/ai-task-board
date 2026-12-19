@@ -40,4 +40,4 @@
 ## 일감 목록
 
 - [Issues](https://github.com/kminsubi/ai-task-board/issues) — 최신 일감부터 확인
-- 첫 일감: [#1 [일일 외주 보드] 5대 AI 비서 리서치·아이디어 과제](https://github.com/kminsubi/ai-task-board/issues/1)
+- 첫 일감: [#1 — 일일 외주 보드: 5대 AI 비서 리서치·아이디어 과제](https://github.com/kminsubi/ai-task-board/issues/1)
